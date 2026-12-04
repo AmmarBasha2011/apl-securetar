@@ -1,0 +1,20 @@
+{
+  "name": "securetar",
+  "package": "securetar",
+  "version": "1.0.0",
+  "title": "مكتبة securetar — مكتبة securetar للغة APL للغة APL",
+  "description": "مكتبة securetar للغة APL. كلمات عربية للغة APL تلف حزمة securetar.",
+  "entry": "securetar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "securetar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "securetar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-securetar"
+}
