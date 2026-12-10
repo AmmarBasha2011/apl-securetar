@@ -3,7 +3,7 @@
  "package": "securetar",
  "version": "1.0.0",
  "title": "مكتبة securetar للغة APL",
- "description": "مكتبة securetar للغة APL. كلمات عربية للغة APL تلف حزمة securetar.",
+ "description": "أرشفة الملفات بأمان في tar بأسماء عربية: التشفير والاستخراج.",
  "entry": "securetar_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
